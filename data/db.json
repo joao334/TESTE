@@ -1,0 +1,302 @@
+{
+  "settings": {
+    "companyName": "Husky Confeiteiro",
+    "document": "CNPJ/MEI a definir",
+    "whatsapp": "5511999999999",
+    "taxRate": 6,
+    "cardFee": 2.99,
+    "marketplaceFee": 26.2,
+    "desiredMargin": 45,
+    "monthlyGoal": 3000,
+    "theme": "husky"
+  },
+  "products": [
+    {
+      "id": "p1",
+      "name": "Lambe Lambe Brigadeiro",
+      "sku": "HUSKY-BRI-250",
+      "category": "Bolo de pote 250ml",
+      "price": 18,
+      "cost": 7.5,
+      "stock": 12,
+      "minStock": 4,
+      "active": true,
+      "channel": "WhatsApp / iFood",
+      "description": "Bolo de chocolate com camadas cremosas de brigadeiro.",
+      "image": "assets/bolo-brigadeiro.svg"
+    },
+    {
+      "id": "p2",
+      "name": "Abana Rabo",
+      "sku": "HUSKY-MAR-250",
+      "category": "Bolo de pote 250ml",
+      "price": 18,
+      "cost": 7.8,
+      "stock": 10,
+      "minStock": 4,
+      "active": true,
+      "channel": "WhatsApp / iFood",
+      "description": "Bolo de chocolate com maracujá: doce, ácido e perfeito.",
+      "image": "assets/bolo-maracuja.svg"
+    },
+    {
+      "id": "p3",
+      "name": "Uivo de Prestígio",
+      "sku": "HUSKY-PRE-250",
+      "category": "Bolo de pote 250ml",
+      "price": 18,
+      "cost": 7.7,
+      "stock": 8,
+      "minStock": 4,
+      "active": true,
+      "channel": "WhatsApp / iFood",
+      "description": "Chocolate com coco cremoso em camadas marcantes.",
+      "image": "assets/bolo-prestigio.svg"
+    },
+    {
+      "id": "p4",
+      "name": "Pata Crocante",
+      "sku": "HUSKY-ORE-250",
+      "category": "Bolo de pote 250ml",
+      "price": 18,
+      "cost": 8.1,
+      "stock": 9,
+      "minStock": 4,
+      "active": true,
+      "channel": "WhatsApp / iFood",
+      "description": "Creme de leite ninho com Oreo crocante.",
+      "image": "assets/bolo-oreo.svg"
+    }
+  ],
+  "clients": [
+    {
+      "id": "c1",
+      "name": "Cliente Exemplo",
+      "phone": "11999999999",
+      "email": "",
+      "segment": "Novo",
+      "status": "Ativo",
+      "totalSpent": 36,
+      "notes": "Gosta de bolos de pote 250ml."
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "f1",
+      "name": "Mercado / Atacadista",
+      "contact": "Compras",
+      "phone": "",
+      "category": "Ingredientes",
+      "rating": 5,
+      "notes": "Leite condensado, creme de leite, farinha, açúcar e chocolate."
+    },
+    {
+      "id": "f2",
+      "name": "Fornecedor de Embalagens",
+      "contact": "Embalagens",
+      "phone": "",
+      "category": "Embalagens",
+      "rating": 4,
+      "notes": "Potes 250ml, colheres, sacos kraft e etiquetas."
+    }
+  ],
+  "orders": [
+    {
+      "id": "o1",
+      "clientId": "c1",
+      "customerName": "Cliente Exemplo",
+      "customerPhone": "11999999999",
+      "customerAddress": "Retirada",
+      "deliveryType": "Retirada",
+      "status": "Aguardando pagamento",
+      "channel": "App do cliente",
+      "payment": "Pix",
+      "items": [
+        {
+          "productId": "p2",
+          "qty": 1
+        },
+        {
+          "productId": "p4",
+          "qty": 1
+        }
+      ],
+      "createdAt": "2026-04-25",
+      "dueDate": "2026-04-25"
+    }
+  ],
+  "sales": [
+    {
+      "id": "s1",
+      "productId": "p2",
+      "qty": 2,
+      "channel": "WhatsApp",
+      "payment": "Pix",
+      "total": 36,
+      "createdAt": "2026-04-25"
+    },
+    {
+      "id": "s2",
+      "productId": "p1",
+      "qty": 1,
+      "channel": "iFood",
+      "payment": "Online",
+      "total": 18,
+      "createdAt": "2026-04-25"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "e1",
+      "category": "Embalagem",
+      "description": "Potes 250ml, colheres e saco kraft",
+      "value": 91.72,
+      "createdAt": "2026-04-25"
+    },
+    {
+      "id": "e2",
+      "category": "Ingredientes",
+      "description": "Compra base de ingredientes",
+      "value": 120,
+      "createdAt": "2026-04-25"
+    }
+  ],
+  "purchases": [
+    {
+      "id": "pc1",
+      "supplierId": "f1",
+      "description": "Ingredientes para produção da semana",
+      "value": 120,
+      "status": "Recebido",
+      "createdAt": "2026-04-25"
+    },
+    {
+      "id": "pc2",
+      "supplierId": "f2",
+      "description": "Potes, colheres e sacos kraft",
+      "value": 91.72,
+      "status": "Recebido",
+      "createdAt": "2026-04-25"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "m1",
+      "name": "Lançamento Abana Rabo",
+      "channel": "Instagram",
+      "budget": 60,
+      "leads": 28,
+      "sales": 8,
+      "status": "Ativa",
+      "start": "2026-04-25",
+      "objective": "Gerar desejo e pedidos para o sabor chocolate com maracujá."
+    },
+    {
+      "id": "m2",
+      "name": "Cardápio iFood",
+      "channel": "iFood",
+      "budget": 0,
+      "leads": 18,
+      "sales": 5,
+      "status": "Planejada",
+      "start": "2026-04-25",
+      "objective": "Organizar cardápio e aumentar conversão."
+    }
+  ],
+  "posts": [
+    {
+      "id": "ig1",
+      "title": "Surpresa Abana Rabo",
+      "platform": "Instagram",
+      "format": "Reels",
+      "status": "Planejado",
+      "date": "2026-04-25",
+      "caption": "SURPRESA! O segredo que a Husky guardou finalmente saiu do forno: Abana Rabo, chocolate com maracujá por R$18.",
+      "goal": "Vendas"
+    },
+    {
+      "id": "ig2",
+      "title": "Bastidores da produção",
+      "platform": "Stories",
+      "format": "Vídeo curto",
+      "status": "Rascunho",
+      "date": "2026-04-25",
+      "caption": "Por trás de cada potinho existe carinho, cuidado e muito sabor.",
+      "goal": "Relacionamento"
+    }
+  ],
+  "employees": [
+    {
+      "id": "rh1",
+      "name": "Produção",
+      "role": "Confeitaria",
+      "department": "Operações",
+      "salary": 0,
+      "status": "Ativo",
+      "performance": 95
+    },
+    {
+      "id": "rh2",
+      "name": "Atendimento",
+      "role": "Pedidos e clientes",
+      "department": "Comercial",
+      "salary": 0,
+      "status": "Ativo",
+      "performance": 90
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "title": "Atualizar cardápio com os 4 sabores",
+      "owner": "Marketing",
+      "priority": "Alta",
+      "status": "Em andamento",
+      "dueDate": "2026-04-25"
+    },
+    {
+      "id": "t2",
+      "title": "Conferir estoque de embalagens",
+      "owner": "Operações",
+      "priority": "Média",
+      "status": "Pendente",
+      "dueDate": "2026-04-25"
+    }
+  ],
+  "cashMovements": [
+    {
+      "id": "cx1",
+      "type": "Entrada",
+      "description": "Venda WhatsApp",
+      "value": 36,
+      "method": "Pix",
+      "createdAt": "2026-04-25"
+    },
+    {
+      "id": "cx2",
+      "type": "Saída",
+      "description": "Compra de embalagens",
+      "value": 91.72,
+      "method": "Débito",
+      "createdAt": "2026-04-25"
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "name": "Administrador Husky",
+      "email": "admin@husky.com",
+      "password": "husky123",
+      "role": "Administrador",
+      "active": true
+    },
+    {
+      "id": "u2",
+      "name": "Administrador",
+      "email": "admin@empresa.com",
+      "password": "admin123",
+      "role": "Administrador",
+      "active": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<svg width="420" height="420" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="420" height="420" rx="64" fill="#F7F9FB"/>
+<circle cx="210" cy="210" r="155" fill="#EDD8AB" opacity=".45"/>
+<rect x="105" y="115" width="210" height="42" rx="18" fill="#DDE7F2"/>
+<rect x="118" y="148" width="184" height="176" rx="28" fill="#FFFFFF" stroke="#3B6DA6" stroke-width="6"/>
+<path d="M125 186H295V246H125V186Z" fill="#5F442E"/>
+<path d="M125 246H295V302C295 314 285 324 273 324H147C135 324 125 314 125 302V246Z" fill="#F3DFC0"/>
+<rect x="143" y="205" width="134" height="66" rx="20" fill="#FFFFFF" opacity=".85"/>
+<text x="210" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="900" fill="#5F442E">BRIGADEIRO</text>
+<text x="210" y="261" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#577FAC">250ml</text>
+<circle cx="145" cy="176" r="10" fill="#EDD8AB"/>
+<circle cx="276" cy="178" r="8" fill="#EDD8AB"/>
+<path d="M185 94C196 82 224 82 235 94" stroke="#3B6DA6" stroke-width="8" stroke-linecap="round"/>
+</svg>

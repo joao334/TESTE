@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>App do Cliente | Husky Confeiteiro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="husky">
+  <main class="client-shell husky-client">
+    <header class="client-top">
+      <div class="client-brand">
+        <img src="assets/husky-logo.svg" class="client-brand-img" alt="Husky Confeiteiro">
+        <div>
+          <strong id="clientStoreName">Husky Confeiteiro</strong>
+          <p class="client-note">Cardápio online • Bolos de pote 250ml</p>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn ghost" onclick="showClientTab('shop')">Cardápio</button>
+        <button class="btn ghost" onclick="showClientTab('orders')">Meus pedidos</button>
+        <button class="btn ghost" onclick="loadClientData()">Atualizar</button>
+      </div>
+    </header>
+
+    <section class="client-main">
+      <div class="client-hero husky-hero-client">
+        <div>
+          <p class="eyebrow">Husky Confeiteiro</p>
+          <h1>Bolos de pote que conquistam na primeira colher.</h1>
+          <p>Escolha seus sabores favoritos, acompanhe o status do pedido e veja quando ele estiver em produção ou saindo para entrega.</p>
+        </div>
+        <img src="assets/husky-logo.svg" class="hero-husky-img" alt="Mascote Husky">
+      </div>
+
+      <section class="card client-profile-card">
+        <div class="card-header">
+          <div>
+            <h2>Meu perfil</h2>
+            <p>Preencha seus dados uma vez e acompanhe seus pedidos pelo telefone.</p>
+          </div>
+          <span class="badge gold">Cliente Husky</span>
+        </div>
+        <div class="form">
+          <div class="field">
+            <label>Nome</label>
+            <input id="customerName" placeholder="Seu nome">
+          </div>
+          <div class="field">
+            <label>Telefone / WhatsApp</label>
+            <input id="customerPhone" placeholder="11999999999">
+          </div>
+          <div class="field full">
+            <label>Endereço / observação padrão</label>
+            <textarea id="customerAddress" placeholder="Endereço, ponto de referência ou retirada"></textarea>
+          </div>
+        </div>
+        <div class="actions" style="margin-top:12px">
+          <button class="btn" onclick="saveClientProfile()">Salvar perfil</button>
+          <button class="btn ghost" onclick="loadMyOrders()">Buscar meus pedidos</button>
+        </div>
+      </section>
+
+      <section class="client-tab" id="clientTabShop">
+        <section class="card">
+          <div class="card-header">
+            <div>
+              <h2>Cardápio Husky</h2>
+              <p>Escolha seus bolos de pote favoritos.</p>
+            </div>
+          </div>
+          <div id="clientProducts" class="client-products"></div>
+        </section>
+
+        <aside class="card client-cart">
+          <div class="card-header">
+            <div>
+              <h2>Seu pedido</h2>
+              <p>Confira os itens antes de enviar.</p>
+            </div>
+          </div>
+
+          <div id="clientCart"></div>
+
+          <div class="form" style="margin-top:14px">
+            <div class="field">
+              <label>Entrega</label>
+              <select id="deliveryType">
+                <option>Entrega</option>
+                <option>Retirada</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Pagamento</label>
+              <select id="paymentMethod">
+                <option>Pix</option>
+                <option>Crédito</option>
+                <option>Débito</option>
+                <option>Dinheiro</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="btn" style="width:100%; margin-top:14px" onclick="sendClientOrder()">Enviar pedido</button>
+          <p class="client-note" id="clientStatus" style="margin-top:12px">Carregando produtos...</p>
+        </aside>
+      </section>
+
+      <section class="client-tab" id="clientTabOrders" style="display:none">
+        <section class="card">
+          <div class="card-header">
+            <div>
+              <h2>Meus pedidos</h2>
+              <p>Acompanhe o andamento em tempo real.</p>
+            </div>
+            <button class="btn ghost" onclick="loadMyOrders()">Atualizar pedidos</button>
+          </div>
+          <div id="myOrders" class="my-orders"></div>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script src="husky-config.js"></script>
+  <script src="cliente.js"></script>
+</body>
+</html>

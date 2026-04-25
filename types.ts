@@ -1,0 +1,12 @@
+export type ID = string;
+export type Product = { id: ID; name: string; sku: string; category: string; price: number; cost: number; stock: number; minStock: number; active: boolean; channel: string; description: string; };
+export type Client = { id: ID; name: string; phone: string; email: string; segment: string; status: string; totalSpent: number; notes: string; };
+export type Supplier = { id: ID; name: string; contact: string; phone: string; category: string; rating: number; notes: string; };
+export type OrderItem = { productId: ID; qty: number; };
+export type Order = { id: ID; clientId: ID; status: string; channel: string; payment: string; items: OrderItem[]; createdAt: string; dueDate: string; };
+export type Sale = { id: ID; productId: ID; qty: number; channel: string; payment: string; total: number; createdAt: string; };
+export type Expense = { id: ID; category: string; description: string; value: number; createdAt: string; };
+export type Campaign = { id: ID; name: string; channel: string; budget: number; leads: number; sales: number; status: string; start: string; objective: string; };
+export type SocialPost = { id: ID; title: string; platform: string; format: string; status: string; date: string; caption: string; goal: string; };
+export type Employee = { id: ID; name: string; role: string; department: string; salary: number; status: string; performance: number; };
+export type EnterpriseDatabase = { settings: Record<string, string | number>; products: Product[]; clients: Client[]; suppliers: Supplier[]; orders: Order[]; sales: Sale[]; expenses: Expense[]; campaigns: Campaign[]; posts: SocialPost[]; employees: Employee[]; tasks: any[]; purchases: any[]; cashMovements: any[]; };

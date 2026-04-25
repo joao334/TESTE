@@ -1,0 +1,9 @@
+{
+  "name": "Husky Confeiteiro Suite",
+  "short_name": "Husky Suite",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f9fb",
+  "theme_color": "#3b6da6",
+  "icons": []
+}

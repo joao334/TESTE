@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Husky Confeiteiro Suite</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  
+<section class="login-page" id="loginPage">
+  <div class="login-card">
+    <div class="login-hero">
+      <div>
+        <p class="eyebrow">Acesso seguro</p>
+        <h1>Husky Confeiteiro Suite</h1>
+        <p>Painel completo da Husky Confeiteiro para caixa, pedidos, estoque, marketing, Instagram e relatórios.</p>
+      </div>
+      <div class="login-badges">
+        <span>Login administrativo</span>
+        <span>Pedidos em tempo real</span>
+        <span>App do cliente</span>
+      </div>
+    </div>
+
+    <form class="login-form" onsubmit="login(event)">
+      <h2>Entrar no sistema</h2>
+      <p>Use o acesso administrativo para gerenciar a empresa.</p>
+
+      <div class="field">
+        <label>E-mail</label>
+        <input id="loginEmail" type="email" value="admin@husky.com" autocomplete="username">
+      </div>
+
+      <div class="field">
+        <label>Senha</label>
+        <input id="loginPassword" type="password" value="husky123" autocomplete="current-password">
+      </div>
+
+      <button class="btn" type="submit" style="margin-top:14px">Acessar painel</button>
+      <button class="btn ghost" type="button" style="margin-top:8px" onclick="window.open('cliente.html','_blank')">Abrir app do cliente</button>
+
+      <p class="login-hint">Acesso padrão: <strong>admin@husky.com</strong> / <strong>husky123</strong></p>
+      <p class="login-error" id="loginError">E-mail ou senha inválidos.</p>
+    </form>
+  </div>
+</section>
+
+<div class="app" id="adminApp" style="display:none">
+
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">🐺</div>
+        <div>
+          <strong>Husky</strong>
+          <span>Confeiteiro Suite</span>
+        </div>
+      </div>
+      <nav id="nav"></nav>
+      <div class="side-card">
+        <small>Status do sistema</small>
+        <strong id="systemStatus">Local</strong>
+        <span>Banco JSON + navegador</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Painel corporativo</p>
+          <h1 id="pageTitle">Dashboard Executivo</h1>
+        </div>
+        <div class="top-actions">
+          <button class="btn ghost" onclick="exportBackup()">Exportar backup</button>
+          <label class="btn ghost import-label">Importar <input type="file" accept="application/json" hidden onchange="importBackup(event)" /></label>
+          <button class="btn ghost" onclick="window.print()">Imprimir</button>
+          <button class="btn ghost" onclick="toggleOrderSound()" id="soundToggle">Som: ligado</button>
+          <button class="btn ghost" onclick="window.open('cliente.html', '_blank')">App do cliente</button>
+          <button class="btn ghost" onclick="logout()">Sair</button>
+          <button class="btn danger" onclick="resetDatabase()">Resetar</button>
+        </div>
+      </header>
+      <section id="content" class="content"></section>
+    </main>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="husky-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
